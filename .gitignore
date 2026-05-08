@@ -1,0 +1,7 @@
+.next/
+node_modules/
+venv/
+tsconfig.tsbuildinfo
+.agents/
+.codex/
+*.log
